@@ -1,0 +1,41 @@
+.theme-nude { background:#f3eee9; }
+.theme-olive { background:#eceee6; }
+.theme-mauve { background:#f1e7ec; }
+.theme-dark { background:#1c1c1c; color:#f5f5f5; }
+/* DARK MODE THEME */
+.theme-darkmode {
+    --bg-base: #1a1a1a;
+    --text-base: #f2f2f2;
+    --accent-1: #5a4a4d;
+    --accent-2: #8c7a80;
+    --accent-3: #4b6a4b;
+    --border: #333333;
+}
+
+body.theme-darkmode {
+    background: var(--bg-base);
+    color: var(--text-base);
+}
+
+.page {
+    background: var(--bg-base);
+    color: var(--text-base);
+}
+
+.cover {
+    background: linear-gradient(180deg, var(--accent-1), var(--accent-2));
+    color: var(--text-base);
+}
+
+.month-box,
+.focus-box,
+.day,
+.notes-area {
+    background: rgba(255,255,255,0.08);
+    border: 1px solid var(--border);
+}
+
+.month-tabs a {
+    background: var(--accent-2);
+    color: var(--text-base);
+}

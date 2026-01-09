@@ -1,0 +1,194 @@
+<style>
+:root {
+    --nude: #f2ede8;
+    --brown: #4a3b35;
+    --black: #1c1c1c;
+    --mauve: #9c7a8c;
+    --olive: #7a8466;
+    --line: rgba(0,0,0,0.15);
+
+    --bg-base: var(--nude);
+    --text-base: var(--olive);
+}
+
+body {
+    margin: 0;
+    font-family: "Helvetica Neue", serif;
+    background: var(--bg-base);
+    color: var(--text-base);
+}
+
+.page {
+    width: 1024px;
+    height: 1366px;
+    padding: 60px;
+    box-sizing: border-box;
+    page-break-after: always;
+    background: var(--bg-base);
+}
+
+/* COVER */
+.cover {
+    background: linear-gradient(
+        180deg,
+        #c9a3b6,   /* nude mauve pink */
+        #9c7a8c    /* your mauve */
+    );
+    color: var(--olive);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+}
+
+.cover h1 {
+    font-size: 96px;
+    margin: 0;
+}
+
+.cover h2 {
+    letter-spacing: 2px;
+    font-weight: 300;
+}
+
+/* MONTH */
+.month-cover h1 {
+    font-size: 64px;
+    letter-spacing: 1px;
+    text-align: center;
+    color: var(--mauve);
+    margin-bottom: 20px;
+
+}
+
+/* MONTHLY FOCUS */
+.monthly-layout {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.focus-box {
+    border: 1px solid var(--mauve);
+    height: 240px;
+    padding: 20px;
+}
+
+/* WEEKLY HORIZONTAL CALENDAR */
+.weekly h3 {
+    font-weight: 400;
+    letter-spacing: 1px;
+    margin-bottom: 24px;
+}
+
+.week-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 14px;
+}
+
+.day-box {
+    height: 260px;
+    border: 1px solid var(--line);
+    padding: 12px;
+    box-sizing: border-box;
+    background: rgba(255,255,255,0.35);
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+.day-number {
+    position: absolute;
+    top: 10px;
+    right: 12px;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--brown);
+}
+
+/* NOTES */
+.notes-area {
+    height: 1050px;
+    border-left: 4px solid var(--brown);
+    padding-left: 24px;
+    background: repeating-linear-gradient(
+        to bottom,
+        transparent,
+        transparent 30px,
+        rgba(0,0,0,0.08) 31px
+    );
+}
+
+/* ===========================
+   MONTH CALENDAR GRID
+   =========================== */
+
+.month-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.month-grid .day-name {
+    font-weight: 600;
+    text-align: center;
+    letter-spacing: 1px;
+    padding-bottom: 10px;
+}
+
+.month-grid .day {
+    border: 1px solid var(--mauve);
+    color: var(--olive);
+    height: 170px;
+    padding: 10px;
+    box-sizing: border-box;
+    font-size: 14px;
+    background: rgba(255,255,255,0.3);
+    position: relative;
+}
+
+.month-grid .day span {
+    color: var(--olive);
+    font-weight: 600;
+    display: block;
+    margin-bottom: 6px;
+}
+
+.month-grid .empty {
+    border: none;
+    background: transparent;
+}
+
+/* Federal holidays */
+.month-grid .holiday {
+    background: rgba(179, 0, 89, 0.08);
+    border-color: #b30059;
+}
+
+.month-grid .holiday-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #b30059;
+    margin-top: 4px;
+}
+
+/* Nurses Week */
+.month-grid .nurse-week {
+    background: rgba(0, 120, 160, 0.08);
+    border-color: #0078a0;
+}
+
+.month-grid .nurse-week .holiday-label {
+    color: #0078a0;
+}
+
+@media print {
+  @page { margin: 0; }
+}
+</style>
+
+
